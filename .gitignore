@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.template
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
