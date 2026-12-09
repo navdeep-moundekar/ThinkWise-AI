@@ -1,0 +1,24 @@
+[
+  {
+    "id": "c461dcd3-9b98-4e33-98e8-3bfdaa463a80",
+    "question": "what is it",
+    "answer": "# Research Brief: Adobe AI Design Course Certificate in UNICEF Context\n\n## Scope\nThe evidence [D1] consists of a single-page text snippet from a PDF, purportedly a certificate of completion. It references a course titled “Design Fundamentals with AI - Adobe,” a recipient (Navdeep Moundkar), a completion date (January 16, 2026), a score (82.5%), and an associated official: Ms. Giorgia Varisco, Chief of Generation Unlimited (YuWaah), Youth Development and Partnerships, UNICEF. The snippet also includes a disclaimer: “UNICEF does not endorse any company, product or service.” The scope of this brief is limited to what can be reliably inferred from [D1]; no broader institutional, legal, or programmatic context is claimed.\n\n## Executive Summary\n[D1] appears to document the completion of an Adobe-branded AI design course by an individual, with the certificate attributed to UNICEF’s Generation Unlimited (YuWaah) division. A mandatory disclaimer explicitly separates UNICEF from any endorsement of Adobe or its products. The evidence provides minimal verifiable detail and does not, by itself, confirm the nature of the relationship between UNICEF/YuWaah and Adobe, nor the certificate’s authenticity or official status.\n\n## Findings (Evidence-Supported)\n- [D1] states the document is a “CERTIFICATE OF COMPLETION.” ✓[D1]\n- Recipient: Navdeep Moundkar. ✓[D1]\n- Course: “Design Fundamentals with AI - Adobe.” ✓[D1]\n- Offered by: Adobe. ✓[D1]\n- Completion date: January 16, 2026. ✓[D1]\n- Score: 82.5%. ✓[D1]\n- Official associated: Ms. Giorgia Varisco, Chief of Generation Unlimited (YuWaah), Youth Development and Partnerships, UNICEF. ✓[D1]\n- Disclaimer: “UNICEF does not endorse any company, product or service.” ✓[D1]\n\n## Competing Perspectives\n- **Partnership Interpretation**: The co-appearance of UNICEF’s YuWaah leadership and an Adobe course could suggest a formal collaboration, curriculum contribution, or joint youth-skilling initiative. The disclaimer may be standard legal phrasing rather than an indication of conflict.\n- **Endorsement Ambiguity**: Without additional context, recipients or observers might misinterpret the certificate as UNICEF-endorsed training. The disclaimer is intended to prevent this, but its placement alongside the Adobe branding leaves the relationship ambiguous.\n- **Template or Spam Possibility**: The text format, especially the jumbled ordering in the snippet, could indicate a template, automated generation, or unaffiliated reproduction. This cannot be confirmed from [D1] alone.\n\n## Limitations (Missing/Acknowledged Evidence)\n- [D1] is a preliminary web snippet, not a verified full-text PDF or official release. Web snippets are not full-text verification. ✓\n- No confirmation of whether this is a public program, internal training, or third-party partnership.\n- No verification of Ms. Giorgia Varisco’s actual role, the YuWaah program’s typical activities, or Adobe’s certification framework.\n- No external validation of the certificate’s authenticity, the recipient’s identity, or the course’s accreditation.\n- No data on course content, learning outcomes, delivery mode (online/in-person), or participant eligibility.\n- No statement from UNICEF, Adobe, or YuWaah regarding this specific certificate.\n- The evidence cannot distinguish between an official joint initiative and an unrelated or unofficial document.\n\n## Conclusion\nBased solely on [D1], the document is a certificate of completion for an Adobe AI design course, attributed within a UNICEF YuWaah context, accompanied by a disclaimer distancing UNICEF from endorsement. However, the evidence is insufficient to determine the official nature, legitimacy, or broader context of this certification. The relationship between UNICEF/YuWaah and Adobe, the certificate’s authenticity, and its place within any formal program remain unverified. Further sourced verification from official UNICEF, Adobe, or YuWaah channels is required for any reliable conclusions.",
+    "depth": "deep",
+    "provider": "NVIDIA",
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "sources": [],
+    "passages": [
+      {
+        "name": "adobe.pdf",
+        "page": 1,
+        "score": 0.065,
+        "id": "D1",
+        "preview": "Chief of Generation Unlimited (YuWaah), Youth Development and Partnerships, UNICEF Ms. Giorgia Varisco CERTIFICATE OF COMPLETION U N I C E F d o e s n o t e n d o r s e a n y c o m p a n y , p r o d u c t o r s e r v i c e . This is to cer\u0000fy that Navdeep Moundekar has successfully completed the course Design Fundamentals with AI - Adobe oﬀered by Adobe on January 16, 2026 with a score of 82.5%."
+      }
+    ],
+    "warning": "",
+    "elapsed": 53.9,
+    "created": "2026-12-08T12:02:28.724Z",
+    "demo": false
+  }
+]
